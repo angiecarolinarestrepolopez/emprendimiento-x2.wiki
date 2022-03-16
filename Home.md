@@ -7,6 +7,9 @@ Es difícil para los emprendedores iniciar sus negocios o publicitar sus product
 También ofrecemos hacer publicidad de tu negocio y hacer crecer tu clientela, darte a conocer con más personas para la fácil negociación y forjar lazos entre compradores y vendedores a lo que mas tarde podría convertirse en una nueva y fiable amistad. Posibilitando la manera mas rápida de interconectar a las personas que se encuentran en distintos extremos del país. 
 
 Evelin Ríos Gomez
+
 Angie Carolina Restrepo 
-Cristian Dario Sanchez 
+
+Cristian Dario Sanchez
+ 
 Sergio Andres Bermudez 
